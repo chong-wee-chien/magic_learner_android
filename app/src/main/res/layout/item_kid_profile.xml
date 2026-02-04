@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="8dp">
+
+    <FrameLayout
+        android:layout_width="64dp"
+        android:layout_height="64dp">
+
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:id="@+id/ivKidPhoto"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:src="@drawable/bg_button_primary"
+            app:civ_border_width="2dp"
+            app:civ_border_color="@color/primary" />
+
+        <!-- Active Ring Indicator -->
+        <View
+            android:id="@+id/viewActiveRing"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone" />
+
+        <!-- Edit Icon -->
+        <ImageView
+            android:id="@+id/btnEditProfile"
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:layout_gravity="top|end"
+            android:padding="2dp"
+            android:src="@drawable/ic_edit"
+            android:background="@drawable/bg_circle_primary"
+            android:elevation="2dp"
+            android:visibility="gone"
+            app:tint="@color/white" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tvKidNameAge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Leo, 4"
+        android:textSize="13sp"
+        android:textColor="@color/text_primary_light"
+        android:fontFamily="sans-serif-medium"
+        android:maxLines="1"
+        android:ellipsize="end" />
+</LinearLayout>
